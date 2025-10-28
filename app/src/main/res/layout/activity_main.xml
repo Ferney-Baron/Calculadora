@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/tvRes"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:text="0"
+        android:textSize="56sp"
+        android:textColor="@android:color/black"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@id/tableLayout" />
+
+
+    <TableLayout
+        android:id="@+id/tableLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*"
+        app:layout_constraintTop_toBottomOf="@id/tvRes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <TableRow>
+            <Button android:id="@+id/btn7" android:text="7" android:onClick="calcular" />
+            <Button android:id="@+id/btn8" android:text="8" android:onClick="calcular" />
+            <Button android:id="@+id/btn9" android:text="9" android:onClick="calcular" />
+        </TableRow>
+
+        <TableRow>
+            <Button android:id="@+id/btn4" android:text="4" android:onClick="calcular" />
+            <Button android:id="@+id/btn5" android:text="5" android:onClick="calcular" />
+            <Button android:id="@+id/btn6" android:text="6" android:onClick="calcular" />
+        </TableRow>
+
+        <TableRow>
+            <Button android:id="@+id/btn1" android:text="1" android:onClick="calcular" />
+            <Button android:id="@+id/btn2" android:text="2" android:onClick="calcular" />
+            <Button android:id="@+id/btn3" android:text="3" android:onClick="calcular" />
+        </TableRow>
+
+        <TableRow>
+            <Button android:id="@+id/btnPlus" android:text="+" android:onClick="calcular"  />
+            <Button android:id="@+id/btn0" android:text="0" android:onClick="calcular" />
+            <Button android:id="@+id/btnMinus" android:text="-" android:onClick="calcular" />
+        </TableRow>
+
+        <TableRow>
+            <Button android:id="@+id/btnMul" android:text="*" android:onClick="calcular" />
+            <Button android:id="@+id/btnDiv" android:text="/" android:onClick="calcular" />
+            <Button android:id="@+id/btnEq" android:text="=" android:onClick="calcular" />
+        </TableRow>
+
+        <TableRow>
+            <Button android:id="@+id/btnClear" android:text="C" android:onClick="calcular" />
+        </TableRow>
+
+    </TableLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
